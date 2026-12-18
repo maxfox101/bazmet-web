@@ -1,0 +1,39 @@
+############################
+# Strapi
+############################
+
+.node
+.cache
+.tmp
+.strapi
+.strapi-updater.json
+dist
+build
+.strapi-cloud.json
+
+############################
+# OS / IDE
+############################
+
+.DS_Store
+*.log
+.idea
+.vscode
+
+############################
+# Dependencies / env
+############################
+
+node_modules
+.env
+.env.*
+!.env.example
+
+############################
+# Misc
+############################
+
+coverage
+*.tsbuildinfo
+types/
+database/

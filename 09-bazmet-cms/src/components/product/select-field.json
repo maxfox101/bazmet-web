@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_product_select_fields",
+  "info": {
+    "displayName": "Варианты выбора",
+    "description": "Селекты на карточке товара: материал, размер, покрытие…",
+    "icon": "layer"
+  },
+  "options": {},
+  "attributes": {
+    "fieldId": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "options": {
+      "type": "component",
+      "repeatable": true,
+      "component": "product.option"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_product_options",
+  "info": {
+    "displayName": "Вариант",
+    "description": "Один пункт списка (value + label)",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

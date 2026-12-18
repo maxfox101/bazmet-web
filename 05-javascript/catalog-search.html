@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Результаты поиска — Каталог — БазМет</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<ul>
+<li><a href="index.html">Главная</a></li>
+<li><a href="catalog.html" aria-current="page">Каталог</a></li>
+<li><a href="services.html">Услуги</a></li>
+<li><a href="about.html">О компании</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<h1>Каталог продукции</h1>
+
+<form action="catalog-search.html" method="get" role="search">
+<label for="q">Поиск по каталогу</label>
+<input type="search" id="q" name="q" list="nomenclature" placeholder="Например: ОСТ 1 33055-80" autocomplete="off">
+<datalist id="nomenclature">
+<option value="Гайка ГОСТ 5915-70">
+<option value="Гайка ОСТ 1 33055-80">
+<option value="Гайки 3350А">
+<option value="Болт ГОСТ 7798-70">
+<option value="Болт ОСТ 1 31115-80">
+<option value="Болт нормаль 3082А">
+<option value="Винт ГОСТ 1491-80">
+<option value="Винт ОСТ 1 31528-80">
+<option value="Винты 3157А">
+<option value="Заклёпка ГОСТ 10299-80">
+<option value="Заклёпка ОСТ 1 34040-79">
+<option value="Заклёпки 6043А">
+<option value="Шайба гровер ГОСТ 6402-70">
+<option value="Шайба ОСТ 1 11532-74">
+<option value="Шайба ГОСТ 13439-68">
+</datalist>
+<button type="submit">Найти</button>
+</form>
+
+<div class="catalog-layout">
+<section class="filters" aria-label="Фильтры каталога">
+<h2>Подбор по параметрам</h2>
+<div class="filter-bar">
+<label for="filter-type">Метиз
+<select id="filter-type">
+<option value="">Все</option>
+<option value="nut">Гайки</option>
+<option value="bolt">Болты</option>
+<option value="screw">Винты</option>
+<option value="rivet">Заклёпки</option>
+<option value="washer">Шайбы</option>
+</select>
+</label>
+<label for="filter-standard">Стандарт
+<select id="filter-standard">
+<option value="">Все</option>
+<option value="gost">ГОСТ</option>
+<option value="ost">ОСТ</option>
+<option value="normal">Нормаль</option>
+</select>
+</label>
+<label for="filter-material">Материал
+<select id="filter-material">
+<option value="">Все</option>
+<option value="steel">Сталь</option>
+<option value="30hgsa">Сталь 30ХГСА</option>
+<option value="stainless">Коррозионно-стойкая сталь</option>
+<option value="brass">Латунь</option>
+<option value="aluminum">Алюминиевый сплав</option>
+<option value="copper">Медь</option>
+</select>
+</label>
+<label for="filter-coating">Покрытие
+<select id="filter-coating">
+<option value="">Все</option>
+<option value="zinc">Цинковое</option>
+<option value="cadmium">Кадмиевое</option>
+<option value="oxide">Хим.Окс</option>
+<option value="anodizing">Ан.Окс</option>
+<option value="copper">Медное</option>
+<option value="none">Без покрытия</option>
+</select>
+</label>
+<button type="button" id="filter-reset">Сбросить</button>
+</div>
+</section>
+
+<div class="catalog-content">
+<section>
+<h2>Результаты поиска</h2>
+<p id="search-status" class="search-status"></p>
+<div id="search-results" class="grid"></div>
+</section>
+</div>
+</div>
+</main>
+
+<footer>
+<p>&copy; 2026 ООО «БазМет»</p>
+</footer>
+<script src="js/products.js"></script>
+<script src="js/search.js"></script>
+<script src="js/lightbox.js"></script>
+</body>
+</html>

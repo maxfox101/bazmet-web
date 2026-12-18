@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product",
+    "description": "Изделия каталога БазМет"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "sku": {
+      "type": "string",
+      "unique": true
+    },
+    "standard": {
+      "type": "enumeration",
+      "enum": ["gost", "ost", "normal"],
+      "default": "gost"
+    },
+    "material": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "specs": {
+      "type": "json"
+    },
+    "fields": {
+      "type": "json"
+    },
+    "selectFields": {
+      "type": "component",
+      "repeatable": true,
+      "component": "product.select-field"
+    },
+    "price": {
+      "type": "decimal",
+      "min": 0
+    },
+    "inStock": {
+      "type": "boolean",
+      "default": true
+    },
+    "image": {
+      "type": "string"
+    },
+    "detailImage": {
+      "type": "string"
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category",
+      "inversedBy": "products"
+    }
+  }
+}
